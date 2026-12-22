@@ -886,60 +886,15 @@ Dimpal_Baishya:
 
 ## GitHub activity
 
-<div align="center">
-
-<a href="https://github.com/CornHaki">
-  <img src="https://komarev.com/ghpvc/?username=CornHaki&label=PROFILE+VIEWS&color=006D62&style=flat-square" alt="Profile views" />
-</a>
-<a href="https://github.com/CornHaki?tab=followers">
-  <img src="https://img.shields.io/github/followers/CornHaki?label=Followers&style=flat-square&logo=github&logoColor=white&color=09685F&labelColor=082F33" alt="GitHub followers" />
-</a>
-<a href="https://github.com/CornHaki?tab=repositories">
-  <img src="https://img.shields.io/github/stars/CornHaki?affiliations=OWNER&label=Stars&style=flat-square&logo=github&logoColor=white&color=08776B&labelColor=082F33" alt="GitHub stars" />
-</a>
-
-</div>
-
-### Code worth exploring
-
-| Project | Where to look |
-| --- | --- |
-| **ECG research** | [Training and evaluation notebook](https://github.com/CornHaki/myocardial-infarction-detection/blob/main/myocardial_infarction_PTB_XL.ipynb) · Compare the four models on patient-separated data. |
-| **Raimona Cargo** | [Booking endpoint](https://github.com/CornHaki/transport-backend/blob/main/app.py#L334) · Follow a booking from the API request to [PDF invoice generation](https://github.com/CornHaki/transport-backend/blob/main/app.py#L83). |
-| **NeuroMemory** | [Text embeddings](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/core/retriever.py#L10) · Explore how messages become vectors, then inspect the [memory tests](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/tests/test_memory.py). |
-| **UseEquip** | [Firestore rules](https://github.com/CornHaki/useequip/blob/main/firestore.rules#L12-L29) · See how the app distinguishes account status, roles and ownership. |
-
-[Public repositories](https://github.com/CornHaki?tab=repositories) · [Commits by CornHaki](https://github.com/search?q=author%3ACornHaki&type=commits) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ACornHaki)
+[Repositories](https://github.com/CornHaki?tab=repositories) · [Commit history](https://github.com/search?q=author%3ACornHaki&type=commits) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ACornHaki)
 
 <details>
-<summary><strong>Contribution streak, languages and activity</strong></summary>
+<summary>Selected code samples</summary>
 
-<div align="center">
-
-<a href="https://github.com/CornHaki">
-  <img width="49%" src="https://streak-stats.demolab.com?user=CornHaki&theme=dark&background=071F23&border=034449&stroke=034449&ring=6ADFC1&fire=70DDC0&currStreakNum=BEF3DC&sideNums=BEF3DC&currStreakLabel=70DDC0&sideLabels=70DDC0&dates=98C5BD&border_radius=12" alt="GitHub Contribution Streak" />
-</a>
-<a href="https://github.com/CornHaki?tab=repositories">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CornHaki&layout=compact&langs_count=8&hide_border=false&border_radius=12&bg_color=071F23&title_color=70DDC0&text_color=DCF5EB&border_color=034449&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
-</a>
-
-<br><br>
-
-<a href="https://github.com/CornHaki">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CornHaki&theme=nord" alt="GitHub Profile Summary" />
-</a>
-
-<a href="https://github.com/CornHaki">
-  <img width="460" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CornHaki&theme=nord&utcOffset=5.5" alt="Commit Activity by Time of Day" />
-</a>
-
-<br><br>
-
-<a href="https://github.com/CornHaki?tab=repositories">
-  <img src="https://img.shields.io/github/last-commit/CornHaki/CornHaki?style=flat-square&logo=github&logoColor=white&label=Profile%20Updated&color=006D62&labelColor=082F33" alt="Profile Last Updated" />
-</a>
-
-</div>
+- **ECG research** · [Model training and evaluation](https://github.com/CornHaki/myocardial-infarction-detection/blob/main/myocardial_infarction_PTB_XL.ipynb)
+- **Raimona Cargo** · [Booking API](https://github.com/CornHaki/transport-backend/blob/main/app.py#L334) · [Invoice generation](https://github.com/CornHaki/transport-backend/blob/main/app.py#L83)
+- **NeuroMemory** · [Text embeddings](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/core/retriever.py#L10) · [Memory tests](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/tests/test_memory.py)
+- **UseEquip** · [Firestore access rules](https://github.com/CornHaki/useequip/blob/main/firestore.rules#L12-L29)
 
 </details>
 
