@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="ECG research · MODEL EVALUATION">
+<title>ECG research · MODEL EVALUATION</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#061f25"/><stop offset="1" stop-color="#07433f"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#88ECCE" opacity=".2"/></pattern>
+</defs>
+<rect x="1" y="1" width="558" height="198" rx="19" fill="url(#bg)" stroke="#245458" stroke-width="2"/>
+<rect x="330" y="12" width="218" height="174" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="30" y="45" font-size="16" font-weight="bold" letter-spacing="2" fill="#88ECCE">MODEL EVALUATION</text>
+<text x="28" y="103" font-size="37" font-weight="bold" letter-spacing="-1" fill="#F2FFFC">ECG research</text>
+<g transform="translate(30 131)"><rect rx="9" width="107" height="38" fill="#88ECCE" fill-opacity=".09" stroke="#88ECCE" stroke-opacity=".28"/><text x="53.5" y="25" font-size="18" text-anchor="middle" fill="#DAF6F0">PyTorch</text></g><g transform="translate(147 131)"><rect rx="9" width="96" height="38" fill="#88ECCE" fill-opacity=".09" stroke="#88ECCE" stroke-opacity=".28"/><text x="48" y="25" font-size="18" text-anchor="middle" fill="#DAF6F0">PTB-XL</text></g>
+</g>
+<g transform="translate(385 42)" color="#88ECCE" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" fill="none"><path d="M0 60h21q9-17 18 0h8l8 10 10-50 12 80 10-40h12q12-28 25 0h18"/><circle cx="132" cy="60" r="4" fill="currentColor"/></g>
+</svg>

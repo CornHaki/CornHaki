@@ -886,17 +886,14 @@ Dimpal_Baishya:
 
 ## GitHub activity
 
-[Repositories](https://github.com/CornHaki?tab=repositories) · [Commit history](https://github.com/search?q=author%3ACornHaki&type=commits) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ACornHaki)
+<p align="center"><a href="https://github.com/CornHaki?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://github.com/search?q=author%3ACornHaki&type=commits">Commit history</a> &nbsp; · &nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3ACornHaki">Pull requests</a></p>
 
-<details>
-<summary>Selected code samples</summary>
+<p align="center">
+  <a href="https://github.com/CornHaki/myocardial-infarction-detection/blob/main/myocardial_infarction_PTB_XL.ipynb"><img width="49%" src="./assets/activity-ecg.svg" alt="ECG research — model evaluation (PyTorch, PTB-XL)" /></a> <a href="https://github.com/CornHaki/transport-backend/blob/main/app.py#L334"><img width="49%" src="./assets/activity-cargo.svg" alt="Raimona Cargo — booking api (Flask, REST)" /></a><br>
+  <a href="https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/core/retriever.py#L10"><img width="49%" src="./assets/activity-memory.svg" alt="NeuroMemory — vector retrieval (Python, MiniLM)" /></a> <a href="https://github.com/CornHaki/useequip/blob/main/firestore.rules#L12-L29"><img width="49%" src="./assets/activity-equip.svg" alt="UseEquip — access control (Firebase, Firestore)" /></a>
+</p>
 
-- **ECG research** · [Model training and evaluation](https://github.com/CornHaki/myocardial-infarction-detection/blob/main/myocardial_infarction_PTB_XL.ipynb)
-- **Raimona Cargo** · [Booking API](https://github.com/CornHaki/transport-backend/blob/main/app.py#L334) · [Invoice generation](https://github.com/CornHaki/transport-backend/blob/main/app.py#L83)
-- **NeuroMemory** · [Text embeddings](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/core/retriever.py#L10) · [Memory tests](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/tests/test_memory.py)
-- **UseEquip** · [Firestore access rules](https://github.com/CornHaki/useequip/blob/main/firestore.rules#L12-L29)
-
-</details>
+<p align="center"><a href="https://github.com/CornHaki/transport-backend/blob/main/app.py#L83">Raimona Cargo invoice generation</a> &nbsp; · &nbsp; <a href="https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/tests/test_memory.py">NeuroMemory tests</a></p>
 
 ## Contact
 

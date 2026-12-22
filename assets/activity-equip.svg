@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="UseEquip · ACCESS CONTROL">
+<title>UseEquip · ACCESS CONTROL</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#061f25"/><stop offset="1" stop-color="#07433f"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9DF2C9" opacity=".2"/></pattern>
+</defs>
+<rect x="1" y="1" width="558" height="198" rx="19" fill="url(#bg)" stroke="#245458" stroke-width="2"/>
+<rect x="330" y="12" width="218" height="174" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="30" y="45" font-size="16" font-weight="bold" letter-spacing="2" fill="#9DF2C9">ACCESS CONTROL</text>
+<text x="28" y="103" font-size="37" font-weight="bold" letter-spacing="-1" fill="#F2FFFC">UseEquip</text>
+<g transform="translate(30 131)"><rect rx="9" width="118" height="38" fill="#9DF2C9" fill-opacity=".09" stroke="#9DF2C9" stroke-opacity=".28"/><text x="59" y="25" font-size="18" text-anchor="middle" fill="#DAF6F0">Firebase</text></g><g transform="translate(158 131)"><rect rx="9" width="129" height="38" fill="#9DF2C9" fill-opacity=".09" stroke="#9DF2C9" stroke-opacity=".28"/><text x="64.5" y="25" font-size="18" text-anchor="middle" fill="#DAF6F0">Firestore</text></g>
+</g>
+<g transform="translate(385 42)" color="#9DF2C9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" fill="none"><path d="M67 9Q49 22 24 26v26q0 37 43 58 43-21 43-58V26Q85 22 67 9Z"/><path stroke-width="5" d="M47 58l14 14 27-30"/></g>
+</svg>

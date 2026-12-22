@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Raimona Cargo · BOOKING API">
+<title>Raimona Cargo · BOOKING API</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#061f25"/><stop offset="1" stop-color="#123546"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#98D7FF" opacity=".2"/></pattern>
+</defs>
+<rect x="1" y="1" width="558" height="198" rx="19" fill="url(#bg)" stroke="#245458" stroke-width="2"/>
+<rect x="330" y="12" width="218" height="174" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="30" y="45" font-size="16" font-weight="bold" letter-spacing="2" fill="#98D7FF">BOOKING API</text>
+<text x="28" y="103" font-size="37" font-weight="bold" letter-spacing="-1" fill="#F2FFFC">Raimona Cargo</text>
+<g transform="translate(30 131)"><rect rx="9" width="85" height="38" fill="#98D7FF" fill-opacity=".09" stroke="#98D7FF" stroke-opacity=".28"/><text x="42.5" y="25" font-size="18" text-anchor="middle" fill="#DAF6F0">Flask</text></g><g transform="translate(125 131)"><rect rx="9" width="74" height="38" fill="#98D7FF" fill-opacity=".09" stroke="#98D7FF" stroke-opacity=".28"/><text x="37" y="25" font-size="18" text-anchor="middle" fill="#DAF6F0">REST</text></g>
+</g>
+<g transform="translate(385 42)" color="#98D7FF" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" fill="none"><path stroke-dasharray="5 7" d="M12 93h66a16 16 0 0 0 0-32H48a16 16 0 0 1 0-32h69"/><circle cx="12" cy="93" r="6"/><path d="M118 45q-15-16-15-25a15 15 0 1 1 30 0q0 9-15 25Z" fill="#104448"/><circle cx="118" cy="20" r="5"/></g>
+</svg>
