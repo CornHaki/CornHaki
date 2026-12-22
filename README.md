@@ -1,67 +1,67 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:312E81,50:6D28D9,75:8B5CF6,100:4338CA&height=230&section=header&text=Dimpal%20Baishya&fontSize=58&fontColor=FFFFFF&fontAlignY=37&animation=fadeIn&desc=Software%20Engineering%20%20%7C%20%20Artificial%20Intelligence%20%20%7C%20%20Machine%20Learning&descSize=17&descAlignY=58&descColor=E9D5FF" alt="Dimpal Baishya" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BEF3DC,55:B3EFD8,100:8CDEC7&height=188&section=header&text=Dimpal%20Baishya&fontSize=54&fontColor=034449&fontAlignY=35&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%20%20%2F%20%20%20MACHINE%20LEARNING&descSize=15&descAlignY=56&descColor=034449" alt="Dimpal Baishya · Software Engineering and Machine Learning" />
 
 <a href="https://github.com/CornHaki">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=850&height=55&lines=Software+Engineer+%7C+AI+%26+ML+Enthusiast;Full-Stack+Developer+%7C+Product+Builder;Building+Intelligent+Software+%26+Data-Driven+Applications;Exploring+Deep+Learning+%26+Generative+AI;Physics+Graduate+%E2%86%92+Software+Engineering+%E2%86%92+Machine+Learning" alt="Engineering interests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1200&color=168779&center=true&vCenter=true&width=850&height=46&lines=Physics+graduate+%C2%B7+MCA+at+Cotton+University;Building+full-stack+products+with+React+and+Python;Exploring+ECG+signals+and+AI+memory" alt="Engineering interests" />
 </a>
 
 <br>
 
 <a href="https://cottonuniversity.ac.in/">
-  <img src="https://img.shields.io/badge/MCA-Cotton%20University-7C3AED?style=flat-square&logo=googlescholar&logoColor=white&labelColor=161B22" alt="MCA at Cotton University" />
+  <img src="https://img.shields.io/badge/MCA-Cotton%20University-006D62?style=flat-square&logo=googlescholar&logoColor=white&labelColor=082F33" alt="MCA at Cotton University" />
 </a>
 <a href="https://cottonuniversity.ac.in/">
-  <img src="https://img.shields.io/badge/B.Sc.-Physics-6366F1?style=flat-square&logo=academia&logoColor=white&labelColor=161B22" alt="B.Sc. Physics" />
+  <img src="https://img.shields.io/badge/B.Sc.-Physics-09685F?style=flat-square&logo=academia&logoColor=white&labelColor=082F33" alt="B.Sc. Physics" />
 </a>
 <a href="https://www.google.com/maps/search/Guwahati+Assam+India">
-  <img src="https://img.shields.io/badge/Guwahati-Assam%2C%20India-8B5CF6?style=flat-square&logo=googlemaps&logoColor=white&labelColor=161B22" alt="Guwahati, Assam, India" />
+  <img src="https://img.shields.io/badge/Guwahati-Assam%2C%20India-08776B?style=flat-square&logo=googlemaps&logoColor=white&labelColor=082F33" alt="Guwahati, Assam, India" />
 </a>
 
 <br><br>
 
 <a href="https://dimpalbaishya.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-006D62?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/dimpal-baishya-a008a1249/">
-  <img src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-00565A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:baishyadimpal31@gmail.com">
-  <img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-00645F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/CornHaki">
-  <img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-034449?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <br><br>
 
 <a href="https://github.com/CornHaki">
-  <img src="https://komarev.com/ghpvc/?username=CornHaki&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=CornHaki&label=PROFILE+VIEWS&color=006D62&style=flat-square" alt="Profile views" />
 </a>
 <a href="https://github.com/CornHaki?tab=followers">
-  <img src="https://img.shields.io/github/followers/CornHaki?label=Followers&style=flat-square&logo=github&logoColor=white&color=6366F1&labelColor=161B22" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/followers/CornHaki?label=Followers&style=flat-square&logo=github&logoColor=white&color=09685F&labelColor=082F33" alt="GitHub followers" />
 </a>
 <a href="https://github.com/CornHaki?tab=repositories">
-  <img src="https://img.shields.io/github/stars/CornHaki?affiliations=OWNER&label=Stars&style=flat-square&logo=github&logoColor=white&color=8B5CF6&labelColor=161B22" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/stars/CornHaki?affiliations=OWNER&label=Stars&style=flat-square&logo=github&logoColor=white&color=08776B&labelColor=082F33" alt="GitHub stars" />
 </a>
 
 </div>
 
-<br>
+<div align="center">
+
+[Tech stack](#02-technology-stack) · [Featured projects](#04-featured-projects) · [Experience](#05-experience--projects) · [Contact](#12-connect-with-me)
+
+</div>
 
 ---
 
-## 01 &nbsp; About Me
+## 01 About Me
 
-I'm **Dimpal Baishya**, a software developer and MCA student at **Cotton University**, with an academic background in Physics and a growing specialization in Artificial Intelligence and Machine Learning.
+I'm **Dimpal Baishya**, a software developer pursuing an MCA at **Cotton University** in Guwahati. I studied physics before moving into software engineering, and I’m working towards a career in **machine learning engineering**.
 
-My background in physics shapes the way I approach engineering. I break complex problems into smaller components, establish measurable assumptions, experiment with solutions, and evaluate the results.
+I’m interested in what happens when a model makes a mistake. In my ECG research, I compared how often four models missed a case or raised a false alarm. In NeuroMemory, my teammates and I explored how to bring the right detail back into a conversation after hundreds of turns.
 
-I build full-stack applications, develop machine learning models, and explore how intelligent systems can be integrated into practical software products.
-
-My long-term goal is to become a **Machine Learning Engineer** with strong foundations in software engineering, mathematics, deep learning, and production ML systems.
-
-<br>
+I also build full-stack products. For Raimona Cargo, I worked on both sides of the booking process, from the form a customer fills out to the dashboard a dispatcher uses to track shipments.
 
 | Engineering Focus | Areas of Interest |
 |:---|:---|
@@ -79,29 +79,25 @@ My long-term goal is to become a **Machine Learning Engineer** with strong found
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Software%20Engineering-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Software Engineering" />
-<img src="https://img.shields.io/badge/AI%20%26%20ML%20Internships-5B21B6?style=for-the-badge&logo=python&logoColor=white" alt="AI and ML Internships" />
-<img src="https://img.shields.io/badge/Full%20Stack%20Development-4338CA?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Development" />
-<img src="https://img.shields.io/badge/Open%20Source-6D28D9?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
-<img src="https://img.shields.io/badge/Research%20Collaborations-4C1D95?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Research Collaborations" />
+<img src="https://img.shields.io/badge/Software%20Engineering-034449?style=for-the-badge&logo=github&logoColor=white" alt="Software Engineering" />
+<img src="https://img.shields.io/badge/AI%20%26%20ML%20Internships-005352?style=for-the-badge&logo=python&logoColor=white" alt="AI and ML Internships" />
+<img src="https://img.shields.io/badge/Full%20Stack%20Development-00565A?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Development" />
+<img src="https://img.shields.io/badge/Open%20Source-00645F?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
+<img src="https://img.shields.io/badge/Research%20Collaborations-07464A?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Research Collaborations" />
 
 </div>
 
-<br>
-
 ---
 
-## 02 &nbsp; Technology Stack
+## 02 Technology Stack
 
 <div align="center">
 
 ### Languages
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,kotlin&theme=dark&perline=7" alt="Python, C++, C, Java, JavaScript, TypeScript and Kotlin" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js&theme=dark&perline=7" alt="Python, C++, C and JavaScript" />
 </a>
-
-<br><br>
 
 ### Frontend Development
 
@@ -109,15 +105,11 @@ My long-term goal is to become a **Machine Learning Engineer** with strong found
   <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,threejs,bootstrap&theme=dark&perline=7" alt="HTML, CSS, React, Tailwind CSS, Vite, Three.js and Bootstrap" />
 </a>
 
-<br><br>
-
 ### Backend & Databases
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,firebase,mysql,mongodb&theme=dark&perline=7" alt="Node.js, Express, Django, Flask, Firebase, MySQL and MongoDB" />
+  <img src="https://skillicons.dev/icons?i=nodejs,django,flask,firebase,mysql,mongodb&theme=dark&perline=7" alt="Node.js, Django, Flask, Firebase, MySQL and MongoDB" />
 </a>
-
-<br><br>
 
 ### Artificial Intelligence & Machine Learning
 
@@ -127,15 +119,13 @@ My long-term goal is to become a **Machine Learning Engineer** with strong found
 
 <br><br>
 
-<img src="https://img.shields.io/badge/NumPy-312E81?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-4C1D95?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/Keras-5B21B6?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
-<img src="https://img.shields.io/badge/Matplotlib-4338CA?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Seaborn-6366F1?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
-<img src="https://img.shields.io/badge/Jupyter-6D28D9?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-<img src="https://img.shields.io/badge/Google%20Colab-7C3AED?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
-
-<br><br>
+<img src="https://img.shields.io/badge/NumPy-034449?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-07464A?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Keras-005352?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/Matplotlib-00565A?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-09685F?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
+<img src="https://img.shields.io/badge/Jupyter-00645F?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Google%20Colab-006D62?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
 
 ### Cloud, DevOps & Tooling
 
@@ -145,19 +135,17 @@ My long-term goal is to become a **Machine Learning Engineer** with strong found
 
 <br><br>
 
-<img src="https://img.shields.io/badge/WSL-312E81?style=flat-square&logo=linux&logoColor=white" alt="Windows Subsystem for Linux" />
-<img src="https://img.shields.io/badge/LaTeX-4C1D95?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
-<img src="https://img.shields.io/badge/Obsidian-5B21B6?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
-<img src="https://img.shields.io/badge/npm-4338CA?style=flat-square&logo=npm&logoColor=white" alt="npm" />
-<img src="https://img.shields.io/badge/Render-6D28D9?style=flat-square&logo=render&logoColor=white" alt="Render" />
+<img src="https://img.shields.io/badge/WSL-034449?style=flat-square&logo=linux&logoColor=white" alt="Windows Subsystem for Linux" />
+<img src="https://img.shields.io/badge/LaTeX-07464A?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
+<img src="https://img.shields.io/badge/Obsidian-005352?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
+<img src="https://img.shields.io/badge/npm-00565A?style=flat-square&logo=npm&logoColor=white" alt="npm" />
+<img src="https://img.shields.io/badge/Render-00645F?style=flat-square&logo=render&logoColor=white" alt="Render" />
 
 </div>
 
-<br>
-
 ---
 
-## 03 &nbsp; AI / ML Expertise
+## 03 AI / ML Expertise
 
 My machine learning work combines mathematical foundations, practical experimentation, model evaluation, and software development.
 
@@ -165,20 +153,20 @@ My machine learning work combines mathematical foundations, practical experiment
 
 | Domain | Proficiency | Details |
 |:---|:---:|:---|
-| **Mathematics for ML** | ![Foundation](https://img.shields.io/badge/Foundation-4338CA?style=flat-square) | Linear algebra, calculus, probability, statistics, vectors and matrix operations |
-| **Python for ML** | ![Applied](https://img.shields.io/badge/Applied-7C3AED?style=flat-square) | NumPy, Pandas, numerical computation and data preprocessing |
-| **Data Analysis** | ![Applied](https://img.shields.io/badge/Applied-7C3AED?style=flat-square) | Exploratory data analysis, visualization, missing values and feature transformation |
-| **Supervised Learning** | ![Applied](https://img.shields.io/badge/Applied-7C3AED?style=flat-square) | Regression, classification and predictive modelling |
-| **Feature Engineering** | ![Applied](https://img.shields.io/badge/Applied-7C3AED?style=flat-square) | One-hot encoding, feature selection, normalization and standardization |
-| **Neural Networks** | ![Applied](https://img.shields.io/badge/Applied-7C3AED?style=flat-square) | Perceptrons, multilayer networks, activation functions, backpropagation and regularization |
-| **Deep Learning** | ![Project Experience](https://img.shields.io/badge/Project%20Experience-6D28D9?style=flat-square) | CNNs, DenseNet, EfficientNet, multi-scale attention and squeeze-and-excitation |
-| **Model Evaluation** | ![Applied](https://img.shields.io/badge/Applied-7C3AED?style=flat-square) | Accuracy, precision, recall, F1-score, AUROC, AUPRC and confusion matrices |
-| **Explainable AI** | ![Research](https://img.shields.io/badge/Research-5B21B6?style=flat-square) | Model interpretability, attention analysis and medical signal classification |
-| **Embeddings & Retrieval** | ![Project Experience](https://img.shields.io/badge/Project%20Experience-6D28D9?style=flat-square) | Sentence embeddings, cosine similarity, vector representations and semantic search |
-| **Unsupervised Learning** | ![Learning](https://img.shields.io/badge/Learning-3730A3?style=flat-square) | Clustering, distance metrics and dimensionality reduction |
-| **Natural Language Processing** | ![Learning](https://img.shields.io/badge/Learning-3730A3?style=flat-square) | Tokenization, text representations, attention and transformers |
-| **Generative AI** | ![Exploring](https://img.shields.io/badge/Exploring-312E81?style=flat-square) | LLM APIs, prompt engineering, retrieval-augmented generation and AI agents |
-| **MLOps** | ![Exploring](https://img.shields.io/badge/Exploring-312E81?style=flat-square) | Model serving, experiment tracking, containerization and deployment |
+| **Mathematics for ML** | ![Foundation](https://img.shields.io/badge/Foundation-00565A?style=flat-square) | Linear algebra, calculus, probability, statistics, vectors and matrix operations |
+| **Python for ML** | ![Applied](https://img.shields.io/badge/Applied-006D62?style=flat-square) | NumPy, Pandas, numerical computation and data preprocessing |
+| **Data Analysis** | ![Applied](https://img.shields.io/badge/Applied-006D62?style=flat-square) | Exploratory data analysis, visualization, missing values and feature transformation |
+| **Supervised Learning** | ![Applied](https://img.shields.io/badge/Applied-006D62?style=flat-square) | Regression, classification and predictive modelling |
+| **Feature Engineering** | ![Applied](https://img.shields.io/badge/Applied-006D62?style=flat-square) | One-hot encoding, feature selection, normalization and standardization |
+| **Neural Networks** | ![Applied](https://img.shields.io/badge/Applied-006D62?style=flat-square) | Perceptrons, multilayer networks, activation functions, backpropagation and regularization |
+| **Deep Learning** | ![Project Experience](https://img.shields.io/badge/Project%20Experience-00645F?style=flat-square) | CNNs, DenseNet, EfficientNet, multi-scale attention and squeeze-and-excitation |
+| **Model Evaluation** | ![Applied](https://img.shields.io/badge/Applied-006D62?style=flat-square) | Accuracy, precision, recall, F1-score, AUROC, AUPRC and confusion matrices |
+| **Explainable AI** | ![Research](https://img.shields.io/badge/Research-005352?style=flat-square) | Model interpretability, attention analysis and medical signal classification |
+| **Embeddings & Retrieval** | ![Project Experience](https://img.shields.io/badge/Project%20Experience-00645F?style=flat-square) | Sentence embeddings, cosine similarity, vector representations and semantic search |
+| **Unsupervised Learning** | ![Learning](https://img.shields.io/badge/Learning-005F61?style=flat-square) | Clustering, distance metrics and dimensionality reduction |
+| **Natural Language Processing** | ![Learning](https://img.shields.io/badge/Learning-005F61?style=flat-square) | Tokenization, text representations, attention and transformers |
+| **Generative AI** | ![Exploring](https://img.shields.io/badge/Exploring-034449?style=flat-square) | LLM APIs, prompt engineering, retrieval-augmented generation and AI agents |
+| **MLOps** | ![Exploring](https://img.shields.io/badge/Exploring-034449?style=flat-square) | Model serving, experiment tracking, containerization and deployment |
 
 <br>
 
@@ -186,39 +174,35 @@ My machine learning work combines mathematical foundations, practical experiment
 
 ### Machine Learning Workflow
 
-<img src="https://img.shields.io/badge/01-Data%20Collection-312E81?style=for-the-badge&labelColor=161B22" alt="Data Collection" />
-<img src="https://img.shields.io/badge/02-Preprocessing-4338CA?style=for-the-badge&labelColor=161B22" alt="Preprocessing" />
-<img src="https://img.shields.io/badge/03-Feature%20Engineering-5B21B6?style=for-the-badge&labelColor=161B22" alt="Feature Engineering" />
+<img src="https://img.shields.io/badge/01-Data%20Collection-034449?style=for-the-badge&labelColor=082F33" alt="Data Collection" />
+<img src="https://img.shields.io/badge/02-Preprocessing-00565A?style=for-the-badge&labelColor=082F33" alt="Preprocessing" />
+<img src="https://img.shields.io/badge/03-Feature%20Engineering-005352?style=for-the-badge&labelColor=082F33" alt="Feature Engineering" />
 
 <br>
 
-<img src="https://img.shields.io/badge/04-Model%20Training-6D28D9?style=for-the-badge&labelColor=161B22" alt="Model Training" />
-<img src="https://img.shields.io/badge/05-Evaluation-7C3AED?style=for-the-badge&labelColor=161B22" alt="Evaluation" />
-<img src="https://img.shields.io/badge/06-Deployment-8B5CF6?style=for-the-badge&labelColor=161B22" alt="Deployment" />
+<img src="https://img.shields.io/badge/04-Model%20Training-00645F?style=for-the-badge&labelColor=082F33" alt="Model Training" />
+<img src="https://img.shields.io/badge/05-Evaluation-006D62?style=for-the-badge&labelColor=082F33" alt="Evaluation" />
+<img src="https://img.shields.io/badge/06-Deployment-08776B?style=for-the-badge&labelColor=082F33" alt="Deployment" />
 
 </div>
 
-<br>
-
 ---
 
-## 04 &nbsp; Featured Projects
+## 04 Featured Projects
 
 Selected projects across machine learning, deep learning, intelligent systems, and full-stack product development.
 
 <sub>Expand each project to explore its architecture, implementation, evaluation, and engineering decisions.</sub>
-
-<br><br>
 
 <details open>
 <summary><strong>01 &nbsp; | &nbsp; Myocardial Infarction Detection — Explainable Deep Learning</strong></summary>
 
 <br>
 
-<img src="https://img.shields.io/badge/Deep%20Learning-7C3AED?style=flat-square" alt="Deep Learning" />
-<img src="https://img.shields.io/badge/Medical%20AI-4338CA?style=flat-square" alt="Medical AI" />
-<img src="https://img.shields.io/badge/Explainable%20AI-5B21B6?style=flat-square" alt="Explainable AI" />
-<img src="https://img.shields.io/badge/Research-312E81?style=flat-square" alt="Research" />
+<img src="https://img.shields.io/badge/Deep%20Learning-006D62?style=flat-square" alt="Deep Learning" />
+<img src="https://img.shields.io/badge/Medical%20AI-00565A?style=flat-square" alt="Medical AI" />
+<img src="https://img.shields.io/badge/Explainable%20AI-005352?style=flat-square" alt="Explainable AI" />
+<img src="https://img.shields.io/badge/Research-034449?style=flat-square" alt="Research" />
 
 ### Patient-Independent ECG Classification
 
@@ -252,13 +236,11 @@ Evaluation considers sensitivity, specificity, class imbalance, threshold select
 <br>
 
 <a href="https://github.com/CornHaki/myocardial-infarction-detection">
-  <img src="https://img.shields.io/badge/View%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  <img src="https://img.shields.io/badge/View%20Repository-00645F?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
 </a>
 <a href="https://physionet.org/content/ptb-xl/1.0.3/">
-  <img src="https://img.shields.io/badge/PTB--XL%20Dataset-312E81?style=for-the-badge&logo=databricks&logoColor=white" alt="PTB-XL Dataset" />
+  <img src="https://img.shields.io/badge/PTB--XL%20Dataset-034449?style=for-the-badge&logo=databricks&logoColor=white" alt="PTB-XL Dataset" />
 </a>
-
-<br><br>
 
 </details>
 
@@ -267,10 +249,10 @@ Evaluation considers sensitivity, specificity, class imbalance, threshold select
 
 <br>
 
-<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=flat-square" alt="Generative AI" />
-<img src="https://img.shields.io/badge/Vector%20Search-4338CA?style=flat-square" alt="Vector Search" />
-<img src="https://img.shields.io/badge/Embeddings-5B21B6?style=flat-square" alt="Embeddings" />
-<img src="https://img.shields.io/badge/Hackathon-312E81?style=flat-square" alt="Hackathon" />
+<img src="https://img.shields.io/badge/Generative%20AI-006D62?style=flat-square" alt="Generative AI" />
+<img src="https://img.shields.io/badge/Vector%20Search-00565A?style=flat-square" alt="Vector Search" />
+<img src="https://img.shields.io/badge/Embeddings-005352?style=flat-square" alt="Embeddings" />
+<img src="https://img.shields.io/badge/Hackathon-034449?style=flat-square" alt="Hackathon" />
 
 ### Context-Aware Conversational Memory
 
@@ -300,10 +282,8 @@ The project investigates a fundamental limitation of conversational AI systems: 
 <br>
 
 <a href="https://github.com/CornHaki/NeuroHack">
-  <img src="https://img.shields.io/badge/View%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  <img src="https://img.shields.io/badge/View%20Repository-00645F?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
 </a>
-
-<br><br>
 
 </details>
 
@@ -312,9 +292,9 @@ The project investigates a fundamental limitation of conversational AI systems: 
 
 <br>
 
-<img src="https://img.shields.io/badge/Neural%20Networks-7C3AED?style=flat-square" alt="Neural Networks" />
-<img src="https://img.shields.io/badge/TensorFlow-4338CA?style=flat-square" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/Multiclass%20Classification-5B21B6?style=flat-square" alt="Multiclass Classification" />
+<img src="https://img.shields.io/badge/Neural%20Networks-006D62?style=flat-square" alt="Neural Networks" />
+<img src="https://img.shields.io/badge/TensorFlow-00565A?style=flat-square" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Multiclass%20Classification-005352?style=flat-square" alt="Multiclass Classification" />
 
 ### Financial Data Classification
 
@@ -350,10 +330,8 @@ Future evaluation priorities include class-specific precision, recall, F1-score,
 <br>
 
 <a href="https://github.com/CornHaki/credit-score-classification-ann">
-  <img src="https://img.shields.io/badge/View%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  <img src="https://img.shields.io/badge/View%20Repository-00645F?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
 </a>
-
-<br><br>
 
 </details>
 
@@ -362,9 +340,9 @@ Future evaluation priorities include class-specific precision, recall, F1-score,
 
 <br>
 
-<img src="https://img.shields.io/badge/Predictive%20Analytics-7C3AED?style=flat-square" alt="Predictive Analytics" />
-<img src="https://img.shields.io/badge/Binary%20Classification-4338CA?style=flat-square" alt="Binary Classification" />
-<img src="https://img.shields.io/badge/Keras-5B21B6?style=flat-square" alt="Keras" />
+<img src="https://img.shields.io/badge/Predictive%20Analytics-006D62?style=flat-square" alt="Predictive Analytics" />
+<img src="https://img.shields.io/badge/Binary%20Classification-00565A?style=flat-square" alt="Binary Classification" />
+<img src="https://img.shields.io/badge/Keras-005352?style=flat-square" alt="Keras" />
 
 ### Customer Retention Modelling
 
@@ -394,10 +372,8 @@ The project explores the relationship between customer characteristics and churn
 <br>
 
 <a href="https://github.com/CornHaki/Customer-Churn-Prediction-ANN">
-  <img src="https://img.shields.io/badge/View%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  <img src="https://img.shields.io/badge/View%20Repository-00645F?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
 </a>
-
-<br><br>
 
 </details>
 
@@ -406,9 +382,9 @@ The project explores the relationship between customer characteristics and churn
 
 <br>
 
-<img src="https://img.shields.io/badge/HR%20Analytics-7C3AED?style=flat-square" alt="HR Analytics" />
-<img src="https://img.shields.io/badge/Class%20Imbalance-4338CA?style=flat-square" alt="Class Imbalance" />
-<img src="https://img.shields.io/badge/Model%20Evaluation-5B21B6?style=flat-square" alt="Model Evaluation" />
+<img src="https://img.shields.io/badge/HR%20Analytics-006D62?style=flat-square" alt="HR Analytics" />
+<img src="https://img.shields.io/badge/Class%20Imbalance-00565A?style=flat-square" alt="Class Imbalance" />
+<img src="https://img.shields.io/badge/Model%20Evaluation-005352?style=flat-square" alt="Model Evaluation" />
 
 ### Imbalanced Classification Analysis
 
@@ -438,10 +414,8 @@ The experiment highlights how a model can struggle with minority-class predictio
 <br>
 
 <a href="https://github.com/CornHaki/Employee-Attrition-Prediction-ANN">
-  <img src="https://img.shields.io/badge/View%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  <img src="https://img.shields.io/badge/View%20Repository-00645F?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
 </a>
-
-<br><br>
 
 </details>
 
@@ -450,9 +424,9 @@ The experiment highlights how a model can struggle with minority-class predictio
 
 <br>
 
-<img src="https://img.shields.io/badge/Full%20Stack-7C3AED?style=flat-square" alt="Full Stack" />
-<img src="https://img.shields.io/badge/REST%20API-4338CA?style=flat-square" alt="REST API" />
-<img src="https://img.shields.io/badge/Business%20Automation-5B21B6?style=flat-square" alt="Business Automation" />
+<img src="https://img.shields.io/badge/Full%20Stack-006D62?style=flat-square" alt="Full Stack" />
+<img src="https://img.shields.io/badge/REST%20API-00565A?style=flat-square" alt="REST API" />
+<img src="https://img.shields.io/badge/Business%20Automation-005352?style=flat-square" alt="Business Automation" />
 
 ### Transportation Booking & Shipment Management
 
@@ -483,13 +457,11 @@ The application separates customer interactions from administrative responsibili
 <br>
 
 <a href="https://github.com/CornHaki/transport-frontend">
-  <img src="https://img.shields.io/badge/Frontend-6D28D9?style=for-the-badge&logo=react&logoColor=white" alt="Frontend Repository" />
+  <img src="https://img.shields.io/badge/Frontend-00645F?style=for-the-badge&logo=react&logoColor=white" alt="Frontend Repository" />
 </a>
 <a href="https://github.com/CornHaki/transport-backend">
-  <img src="https://img.shields.io/badge/Backend-312E81?style=for-the-badge&logo=flask&logoColor=white" alt="Backend Repository" />
+  <img src="https://img.shields.io/badge/Backend-034449?style=for-the-badge&logo=flask&logoColor=white" alt="Backend Repository" />
 </a>
-
-<br><br>
 
 </details>
 
@@ -498,9 +470,9 @@ The application separates customer interactions from administrative responsibili
 
 <br>
 
-<img src="https://img.shields.io/badge/Frontend%20Engineering-7C3AED?style=flat-square" alt="Frontend Engineering" />
-<img src="https://img.shields.io/badge/Interactive%20UI-4338CA?style=flat-square" alt="Interactive UI" />
-<img src="https://img.shields.io/badge/Product%20Design-5B21B6?style=flat-square" alt="Product Design" />
+<img src="https://img.shields.io/badge/Frontend%20Engineering-006D62?style=flat-square" alt="Frontend Engineering" />
+<img src="https://img.shields.io/badge/Interactive%20UI-00565A?style=flat-square" alt="Interactive UI" />
+<img src="https://img.shields.io/badge/Product%20Design-005352?style=flat-square" alt="Product Design" />
 
 ### Automotive Business Website
 
@@ -531,10 +503,8 @@ The project brings together frontend engineering, motion design, and commercial 
 <br>
 
 <a href="https://github.com/CornHaki/Mono-Motor-Works">
-  <img src="https://img.shields.io/badge/View%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  <img src="https://img.shields.io/badge/View%20Repository-00645F?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
 </a>
-
-<br><br>
 
 </details>
 
@@ -543,9 +513,9 @@ The project brings together frontend engineering, motion design, and commercial 
 
 <br>
 
-<img src="https://img.shields.io/badge/React-7C3AED?style=flat-square" alt="React" />
-<img src="https://img.shields.io/badge/Firebase-4338CA?style=flat-square" alt="Firebase" />
-<img src="https://img.shields.io/badge/Data%20Visualization-5B21B6?style=flat-square" alt="Data Visualization" />
+<img src="https://img.shields.io/badge/React-006D62?style=flat-square" alt="React" />
+<img src="https://img.shields.io/badge/Firebase-00565A?style=flat-square" alt="Firebase" />
+<img src="https://img.shields.io/badge/Data%20Visualization-005352?style=flat-square" alt="Data Visualization" />
 
 ### Personal Subscription & Expense Management
 
@@ -572,8 +542,6 @@ A financial organization dashboard designed to track recurring subscriptions, up
 
 **Engineering outcome:** A complete personal productivity application integrating authentication, recurring data management, and interactive analytics.
 
-<br><br>
-
 </details>
 
 <details>
@@ -581,9 +549,9 @@ A financial organization dashboard designed to track recurring subscriptions, up
 
 <br>
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-7C3AED?style=flat-square" alt="Artificial Intelligence" />
-<img src="https://img.shields.io/badge/Gemini%20API-4338CA?style=flat-square" alt="Gemini API" />
-<img src="https://img.shields.io/badge/Healthcare-5B21B6?style=flat-square" alt="Healthcare" />
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-006D62?style=flat-square" alt="Artificial Intelligence" />
+<img src="https://img.shields.io/badge/Gemini%20API-00565A?style=flat-square" alt="Gemini API" />
+<img src="https://img.shields.io/badge/Healthcare-005352?style=flat-square" alt="Healthcare" />
 
 ### AI-Powered Health Information Assistant
 
@@ -611,8 +579,6 @@ The application is an educational prototype and is not intended to provide clini
 
 **Engineering outcome:** Practical experience integrating language models into a domain-specific user experience.
 
-<br><br>
-
 </details>
 
 <details>
@@ -620,9 +586,9 @@ The application is an educational prototype and is not intended to provide clini
 
 <br>
 
-<img src="https://img.shields.io/badge/Product%20Engineering-7C3AED?style=flat-square" alt="Product Engineering" />
-<img src="https://img.shields.io/badge/Learning%20Platform-4338CA?style=flat-square" alt="Learning Platform" />
-<img src="https://img.shields.io/badge/Progress%20Analytics-5B21B6?style=flat-square" alt="Progress Analytics" />
+<img src="https://img.shields.io/badge/Product%20Engineering-006D62?style=flat-square" alt="Product Engineering" />
+<img src="https://img.shields.io/badge/Learning%20Platform-00565A?style=flat-square" alt="Learning Platform" />
+<img src="https://img.shields.io/badge/Progress%20Analytics-005352?style=flat-square" alt="Progress Analytics" />
 
 ### Structured Engineering Learning Platform
 
@@ -660,44 +626,6 @@ A personalized learning dashboard designed to organize the journey from programm
 
 **Engineering outcome:** A structured learning product that turns a long-term professional objective into measurable weekly activities.
 
-<br><br>
-
-</details>
-
-<details>
-<summary><strong>11 &nbsp; | &nbsp; Exam Syllabus Tracker — Academic Productivity</strong></summary>
-
-<br>
-
-<img src="https://img.shields.io/badge/JavaScript-7C3AED?style=flat-square" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Chart.js-4338CA?style=flat-square" alt="Chart.js" />
-<img src="https://img.shields.io/badge/Productivity-5B21B6?style=flat-square" alt="Productivity" />
-
-### Academic Progress Management
-
-A browser-based productivity application for organizing examination syllabi, monitoring topic completion, and visualizing academic preparation.
-
-| Attribute | Details |
-|:---|:---|
-| **Stack** | HTML, CSS, JavaScript and Chart.js |
-| **Scale** | Subject-level and topic-level preparation tracking |
-| **Performance** | Interactive progress calculations and dynamic chart updates |
-| **Security** | Designed for individual academic progress management |
-| **Impact** | Provides a structured overview of completed and pending examination topics |
-| **Repository** | [syllabus-track](https://github.com/CornHaki/syllabus-track) |
-
-The application applies data visualization and state management to a common student productivity problem.
-
-**Engineering outcome:** A practical implementation of interactive dashboards and measurable academic progress tracking.
-
-<br>
-
-<a href="https://github.com/CornHaki/syllabus-track">
-  <img src="https://img.shields.io/badge/View%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
-</a>
-
-<br><br>
-
 </details>
 
 <br>
@@ -705,29 +633,61 @@ The application applies data visualization and state management to a common stud
 <div align="center">
 
 <a href="https://github.com/CornHaki?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20All%20Repositories-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
+  <img src="https://img.shields.io/badge/Explore%20All%20Repositories-00645F?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
 </a>
 
 </div>
 
-<br>
-
 ---
 
-## 05 &nbsp; Experience
+## 05 Experience & Projects
 
-### Web Development Intern
+### Selected projects
 
-**Prodigy InfoTech** &nbsp; · &nbsp; Remote
+#### Raimona Cargo · Full-stack development
 
-<img src="https://img.shields.io/badge/January%202025-4338CA?style=flat-square&logo=googlecalendar&logoColor=white" alt="January 2025" />
-<img src="https://img.shields.io/badge/Virtual%20Internship-312E81?style=flat-square" alt="Virtual Internship" />
+I built both the frontend and backend of Raimona Cargo with **Himan Kashyap**. We connected the customer booking form to the administrative dashboard, so a shipment could move from a pickup request through status updates, invoicing and email confirmation.
+
+[View platform](https://transport-frontend-drab.vercel.app) · [Frontend repository](https://github.com/CornHaki/transport-frontend) · [Backend repository](https://github.com/CornHaki/transport-backend)
+
+#### Mono Motor Works · Frontend development
+
+I worked with **Himan Kashyap** on the website for an automotive service centre. We organized service information and customer enquiries around a responsive layout, with vehicle animations that follow the visitor’s scroll.
+
+[View website](https://mono-motor-works.vercel.app) · [Repository](https://github.com/CornHaki/Mono-Motor-Works)
+
+#### NeuroHack · AI hackathon
+
+At the **IITG.ai × Smallest.ai hackathon**, I teamed up with **Himan Kashyap** and **Mayur Haque** to build **NeuroMemory**. We explored how an assistant could recall a detail from an earlier conversation. Our prototype ranks stored memories by similarity to the current question and passes relevant matches to the language model.
+
+[Repository and demonstration guide](https://github.com/CornHaki/NeuroHack)
+
+#### Myocardial Infarction Detection · Deep learning research
+
+I compared four deep learning architectures for identifying signs of myocardial infarction in 12-lead ECG recordings from [PTB-XL](https://physionet.org/content/ptb-xl/1.0.3/). I kept patients separate across training and evaluation sets and examined how each model balanced missed cases against false alarms.
+
+[Repository and evaluation results](https://github.com/CornHaki/myocardial-infarction-detection)
+
+#### UseEquip · Product hackathon
+
+I built **UseEquip** with **Arnabjyoti Deka**, **Chandan Giri** and **Katyayan Borthakur** during a hackathon. Together we developed an equipment-sharing application in React and Vite, connecting the interface to Firebase Authentication for sign-in and Cloud Firestore for application data.
+
+[View application](https://useequip-phi.vercel.app) · [Repository](https://github.com/CornHaki/useequip)
+
+### Internships & student work
+
+#### Web Development Intern · Prodigy InfoTech
+
+*Remote*
+
+<img src="https://img.shields.io/badge/January%202025-00565A?style=flat-square&logo=googlecalendar&logoColor=white" alt="January 2025" />
+<img src="https://img.shields.io/badge/Virtual%20Internship-034449?style=flat-square" alt="Virtual Internship" />
 
 <br>
 
 Developed interactive web applications as part of a structured frontend development internship, focusing on responsive layouts, JavaScript programming, and external API integration.
 
-#### Scope of Work
+**Scope of Work**
 
 - Developed an interactive navigation component with scroll-based behaviour.
 - Implemented a stopwatch with timing controls and state management.
@@ -736,38 +696,26 @@ Developed interactive web applications as part of a structured frontend developm
 - Developed a weather application using external API data.
 - Practised version control and repository-based project delivery.
 
-#### Skills
+**Skills**
 
-![HTML5](https://img.shields.io/badge/HTML5-312E81?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-4338CA?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-5B21B6?style=flat-square&logo=javascript&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-6D28D9?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-7C3AED?style=flat-square&logo=github&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-034449?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-00565A?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-005352?style=flat-square&logo=javascript&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-00645F?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-006D62?style=flat-square&logo=github&logoColor=white)
 
-<br>
+#### Web Development Intern · CodSoft
 
-| Assignment | Repository |
-|:---|:---|
-| Responsive Landing Page | [PRODIGY_WD_01](https://github.com/CornHaki/PRODIGY_WD_01) |
-| Stopwatch Application | [PRODIGY_WD_02](https://github.com/CornHaki/PRODIGY_WD_02) |
-| Tic-Tac-Toe Application | [PRODIGY_WD_03](https://github.com/CornHaki/PRODIGY_WD_03) |
-| Personal Portfolio | [PRODIGY_WD_04](https://github.com/CornHaki/PRODIGY_WD_04) |
-| Weather Application | [PRODIGY_WD_05](https://github.com/CornHaki/PRODIGY_WD_05) |
+*Remote*
 
-<br>
-
-### Web Development Intern
-
-**CodSoft** &nbsp; · &nbsp; Remote
-
-<img src="https://img.shields.io/badge/15%20Nov%202024%20–%2015%20Dec%202024-4338CA?style=flat-square&logo=googlecalendar&logoColor=white" alt="November to December 2024" />
-<img src="https://img.shields.io/badge/Virtual%20Internship-312E81?style=flat-square" alt="Virtual Internship" />
+<img src="https://img.shields.io/badge/15%20Nov%202024%20–%2015%20Dec%202024-00565A?style=flat-square&logo=googlecalendar&logoColor=white" alt="November to December 2024" />
+<img src="https://img.shields.io/badge/Virtual%20Internship-034449?style=flat-square" alt="Virtual Internship" />
 
 <br>
 
 Developed frontend applications through practical assignments involving website design, interactive interfaces, and JavaScript-based application logic.
 
-#### Scope of Work
+**Scope of Work**
 
 - Built a responsive personal portfolio.
 - Designed the Innovexa landing page.
@@ -775,46 +723,42 @@ Developed frontend applications through practical assignments involving website 
 - Implemented reusable visual components and responsive layouts.
 - Practised debugging and browser-based interface testing.
 
-#### Skills
+**Skills**
 
-![HTML5](https://img.shields.io/badge/HTML5-312E81?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-4338CA?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-5B21B6?style=flat-square&logo=javascript&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-6D28D9?style=flat-square)
-![UI Development](https://img.shields.io/badge/UI%20Development-7C3AED?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-034449?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-00565A?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-005352?style=flat-square&logo=javascript&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-00645F?style=flat-square)
+![UI Development](https://img.shields.io/badge/UI%20Development-006D62?style=flat-square)
 
-<br>
+#### Software Testing & Bug Fixing · Namami Tourism
 
-### Software Testing & Bug Fixing
+*Student Project*
 
-**Namami Tourism** &nbsp; · &nbsp; Student Project
-
-<img src="https://img.shields.io/badge/Student%20Contributor-4338CA?style=flat-square&logo=github&logoColor=white" alt="Student Contributor" />
-<img src="https://img.shields.io/badge/Quality%20Assurance-312E81?style=flat-square" alt="Quality Assurance" />
+<img src="https://img.shields.io/badge/Student%20Contributor-00565A?style=flat-square&logo=github&logoColor=white" alt="Student Contributor" />
+<img src="https://img.shields.io/badge/Quality%20Assurance-034449?style=flat-square" alt="Quality Assurance" />
 
 <br>
 
 Contributed to the testing and improvement of a tourism-oriented software application through functional verification and defect resolution.
 
-#### Scope of Work
+**Scope of Work**
 
 - Identified interface and application behaviour issues.
 - Reproduced and investigated software defects.
 - Assisted with bug fixes and functional verification.
 - Evaluated usability and application consistency.
 
-#### Skills
+**Skills**
 
-![Testing](https://img.shields.io/badge/Software%20Testing-312E81?style=flat-square)
-![Debugging](https://img.shields.io/badge/Debugging-4338CA?style=flat-square)
-![QA](https://img.shields.io/badge/Quality%20Assurance-5B21B6?style=flat-square)
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-6D28D9?style=flat-square)
-
-<br>
+![Testing](https://img.shields.io/badge/Software%20Testing-034449?style=flat-square)
+![Debugging](https://img.shields.io/badge/Debugging-00565A?style=flat-square)
+![QA](https://img.shields.io/badge/Quality%20Assurance-005352?style=flat-square)
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-00645F?style=flat-square)
 
 ---
 
-## 06 &nbsp; Achievements & Engineering Milestones
+## 06 Achievements & Engineering Milestones
 
 <div align="center">
 
@@ -834,204 +778,75 @@ Contributed to the testing and improvement of a tourism-oriented software applic
 
 </div>
 
-<br>
-
 ---
 
-## 07 &nbsp; Certifications & Professional Development
-
-### Completed Coursework
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Web%20Development%20for%20Beginners-6D28D9?style=for-the-badge&logo=html5&logoColor=white" alt="Web Development for Beginners" />
-<img src="https://img.shields.io/badge/Introduction%20to%20MERN%20Stack-4338CA?style=for-the-badge&logo=react&logoColor=white" alt="Introduction to MERN Stack" />
-
-</div>
-
-<br>
-
-### Certification Roadmap
-
-<sub>The following credentials and learning pathways represent planned professional development.</sub>
-
-<br><br>
-
-#### Amazon Web Services
-
-<a href="https://aws.amazon.com/certification/">
-  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-4338CA?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=161B22" alt="AWS Cloud Practitioner" />
-</a>
-<a href="https://aws.amazon.com/certification/">
-  <img src="https://img.shields.io/badge/AWS-AI%20Practitioner-6D28D9?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=161B22" alt="AWS AI Practitioner" />
-</a>
-<a href="https://aws.amazon.com/certification/">
-  <img src="https://img.shields.io/badge/AWS-Machine%20Learning%20Engineer-7C3AED?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=161B22" alt="AWS Machine Learning Engineer" />
-</a>
-
-<br>
-
-#### Oracle
-
-<a href="https://education.oracle.com/">
-  <img src="https://img.shields.io/badge/Oracle-OCI%20Foundations-4338CA?style=for-the-badge&logo=oracle&logoColor=white&labelColor=161B22" alt="Oracle OCI Foundations" />
-</a>
-<a href="https://education.oracle.com/">
-  <img src="https://img.shields.io/badge/Oracle-AI%20Foundations-6D28D9?style=for-the-badge&logo=oracle&logoColor=white&labelColor=161B22" alt="Oracle AI Foundations" />
-</a>
-<a href="https://education.oracle.com/">
-  <img src="https://img.shields.io/badge/Oracle-Generative%20AI-7C3AED?style=for-the-badge&logo=oracle&logoColor=white&labelColor=161B22" alt="Oracle Generative AI" />
-</a>
-
-<br>
-
-#### NPTEL
-
-<a href="https://nptel.ac.in/">
-  <img src="https://img.shields.io/badge/NPTEL-Machine%20Learning-4338CA?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=161B22" alt="NPTEL Machine Learning" />
-</a>
-<a href="https://nptel.ac.in/">
-  <img src="https://img.shields.io/badge/NPTEL-Deep%20Learning-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=161B22" alt="NPTEL Deep Learning" />
-</a>
-<a href="https://nptel.ac.in/">
-  <img src="https://img.shields.io/badge/NPTEL-Data%20Structures%20%26%20Algorithms-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=161B22" alt="NPTEL Data Structures and Algorithms" />
-</a>
-
-<br>
-
-#### Cisco
-
-<a href="https://www.netacad.com/">
-  <img src="https://img.shields.io/badge/Cisco-Networking%20Basics-4338CA?style=for-the-badge&logo=cisco&logoColor=white&labelColor=161B22" alt="Cisco Networking Basics" />
-</a>
-<a href="https://www.netacad.com/">
-  <img src="https://img.shields.io/badge/Cisco-Python%20Essentials-6D28D9?style=for-the-badge&logo=cisco&logoColor=white&labelColor=161B22" alt="Cisco Python Essentials" />
-</a>
-<a href="https://www.netacad.com/">
-  <img src="https://img.shields.io/badge/Cisco-Cybersecurity-7C3AED?style=for-the-badge&logo=cisco&logoColor=white&labelColor=161B22" alt="Cisco Cybersecurity" />
-</a>
-
-<br><br>
-
----
-
-## 08 &nbsp; Coding Profiles
-
-<div align="center">
-
-### Competitive Programming & Problem-Solving Platforms
-
-<a href="https://leetcode.com/">
-  <img src="https://img.shields.io/badge/LeetCode-312E81?style=for-the-badge&logo=leetcode&logoColor=FFFFFF" height="40" alt="LeetCode" />
-</a>
-&nbsp;
-<a href="https://www.geeksforgeeks.org/">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-4338CA?style=for-the-badge&logo=geeksforgeeks&logoColor=FFFFFF" height="40" alt="GeeksforGeeks" />
-</a>
-&nbsp;
-<a href="https://www.hackerrank.com/">
-  <img src="https://img.shields.io/badge/HackerRank-6D28D9?style=for-the-badge&logo=hackerrank&logoColor=FFFFFF" height="40" alt="HackerRank" />
-</a>
-&nbsp;
-<a href="https://www.codechef.com/">
-  <img src="https://img.shields.io/badge/CodeChef-7C3AED?style=for-the-badge&logo=codechef&logoColor=FFFFFF" height="40" alt="CodeChef" />
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Primary%20Languages-C++%20%7C%20Python-6366F1?style=flat-square&labelColor=161B22" alt="Primary Programming Languages" />
-<img src="https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-8B5CF6?style=flat-square&labelColor=161B22" alt="Data Structures and Algorithms" />
-
-</div>
-
-<br>
-
-| Problem-Solving Area | Topics |
-|:---|:---|
-| **Fundamentals** | Arrays, strings, pointers, recursion and complexity analysis |
-| **Linear Data Structures** | Linked lists, stacks, queues and hash tables |
-| **Non-Linear Data Structures** | Trees, graphs, heaps and priority queues |
-| **Algorithms** | Searching, sorting, greedy algorithms and dynamic programming |
-| **Mathematical Computing** | Matrix operations, vectorization, numerical methods and optimization |
-| **Database Problems** | SQL queries, joins, aggregations, subqueries and window functions |
-
-<br>
-
----
-
-## 09 &nbsp; GitHub Analytics
+## 07 GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/CornHaki">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=CornHaki&show_icons=true&include_all_commits=true&hide_border=false&border_radius=12&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&border_color=312E81&ring_color=7C3AED&rank_icon=github&custom_title=GitHub%20Statistics" alt="Dimpal Baishya's GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=CornHaki&show_icons=true&include_all_commits=true&hide_border=false&border_radius=12&bg_color=071F23&title_color=70DDC0&icon_color=65CFB6&text_color=DCF5EB&border_color=034449&ring_color=6ADFC1&rank_icon=github&custom_title=GitHub%20Statistics" alt="Dimpal Baishya's GitHub Statistics" />
 </a>
 <a href="https://github.com/CornHaki">
-  <img width="49%" src="https://streak-stats.demolab.com?user=CornHaki&theme=dark&background=0D1117&border=312E81&stroke=312E81&ring=8B5CF6&fire=A78BFA&currStreakNum=E9D5FF&sideNums=E9D5FF&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&border_radius=12" alt="GitHub Contribution Streak" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=CornHaki&theme=dark&background=071F23&border=034449&stroke=034449&ring=6ADFC1&fire=70DDC0&currStreakNum=BEF3DC&sideNums=BEF3DC&currStreakLabel=70DDC0&sideLabels=70DDC0&dates=98C5BD&border_radius=12" alt="GitHub Contribution Streak" />
 </a>
 
 <br><br>
 
 <a href="https://github.com/CornHaki?tab=repositories">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CornHaki&layout=compact&langs_count=8&hide_border=false&border_radius=12&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=312E81&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CornHaki&layout=compact&langs_count=8&hide_border=false&border_radius=12&bg_color=071F23&title_color=70DDC0&text_color=DCF5EB&border_color=034449&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
 </a>
 <a href="https://github.com/CornHaki">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CornHaki&theme=tokyonight&utcOffset=5.5" alt="Commit Activity by Time of Day" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CornHaki&theme=nord&utcOffset=5.5" alt="Commit Activity by Time of Day" />
 </a>
 
 <br><br>
 
 <a href="https://github.com/CornHaki">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CornHaki&theme=tokyonight" alt="GitHub Profile Summary" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CornHaki&theme=nord" alt="GitHub Profile Summary" />
 </a>
 
 </div>
 
-<br>
-
 ---
 
-## 10 &nbsp; GitHub Trophies
+## 08 GitHub Trophies
 
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=CornHaki&theme=tokyonight&no-frame=true&no-bg=true&column=6&row=2&margin-w=12&margin-h=12" alt="GitHub Profile Trophies" />
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=CornHaki&theme=algolia&no-frame=true&no-bg=true&column=6&row=2&margin-w=12&margin-h=12" alt="GitHub Profile Trophies" />
 </a>
 
 </div>
 
-<br>
-
 ---
 
-## 11 &nbsp; Contribution Activity
+## 09 Contribution Activity
 
 <div align="center">
 
 <a href="https://github.com/CornHaki">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CornHaki&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&area_color=5B21B6&hide_border=true&radius=12&custom_title=Dimpal%20Baishya%20%7C%20Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CornHaki&bg_color=071F23&color=70DDC0&line=6ADFC1&point=BEF3DC&area=true&area_color=005352&hide_border=true&radius=12&custom_title=Dimpal%20Baishya%20%7C%20Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
 </a>
 
 <br><br>
 
 <a href="https://github.com/CornHaki?tab=repositories">
-  <img src="https://img.shields.io/github/last-commit/CornHaki/CornHaki?style=flat-square&logo=github&logoColor=white&label=Profile%20Updated&color=7C3AED&labelColor=161B22" alt="Profile Last Updated" />
+  <img src="https://img.shields.io/github/last-commit/CornHaki/CornHaki?style=flat-square&logo=github&logoColor=white&label=Profile%20Updated&color=006D62&labelColor=082F33" alt="Profile Last Updated" />
 </a>
 <a href="https://github.com/CornHaki?tab=followers">
-  <img src="https://img.shields.io/github/followers/CornHaki?style=flat-square&logo=github&logoColor=white&label=Community&color=6366F1&labelColor=161B22" alt="GitHub Community" />
+  <img src="https://img.shields.io/github/followers/CornHaki?style=flat-square&logo=github&logoColor=white&label=Community&color=09685F&labelColor=082F33" alt="GitHub Community" />
 </a>
 <a href="https://github.com/CornHaki?tab=repositories">
-  <img src="https://img.shields.io/github/stars/CornHaki?affiliations=OWNER&style=flat-square&logo=github&logoColor=white&label=Repository%20Stars&color=8B5CF6&labelColor=161B22" alt="Repository Stars" />
+  <img src="https://img.shields.io/github/stars/CornHaki?affiliations=OWNER&style=flat-square&logo=github&logoColor=white&label=Repository%20Stars&color=08776B&labelColor=082F33" alt="Repository Stars" />
 </a>
 
 </div>
 
-<br>
-
 ---
 
-## 12 &nbsp; Contribution Snake
+## 10 Contribution Snake
 
 <div align="center">
 
@@ -1047,11 +862,14 @@ Contributed to the testing and improvement of a tourism-oriented software applic
 
 </div>
 
-<br>
-
 ---
 
-## 13 &nbsp; Current Focus
+## 11 Current Focus
+
+I’m studying how neural networks learn, how to evaluate their mistakes and how to serve a trained model through an API.
+
+<details>
+<summary><strong>Explore my learning plan and current builds</strong></summary>
 
 ```yaml
 Dimpal_Baishya:
@@ -1165,11 +983,11 @@ Dimpal_Baishya:
     - Learn through implementation
 ```
 
-<br>
+</details>
 
 ---
 
-## 14 &nbsp; Connect With Me
+## 12 Connect With Me
 
 <div align="center">
 
@@ -1180,34 +998,32 @@ I welcome conversations about software engineering, machine learning, intelligen
 <br>
 
 <a href="mailto:baishyadimpal31@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Gmail" />
+  <img src="https://img.shields.io/badge/Gmail-00645F?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Gmail" />
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/dimpal-baishya-a008a1249/">
-  <img src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-00565A?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="https://github.com/CornHaki">
-  <img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white" height="40" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-034449?style=for-the-badge&logo=github&logoColor=white" height="40" alt="GitHub" />
 </a>
 &nbsp;
 <a href="https://dimpalbaishya.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" height="40" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-006D62?style=for-the-badge&logo=vercel&logoColor=white" height="40" alt="Portfolio" />
 </a>
 
 <br><br>
 
 <a href="mailto:baishyadimpal31@gmail.com">
-  <img src="https://img.shields.io/badge/baishyadimpal31%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=A78BFA" alt="baishyadimpal31@gmail.com" />
+  <img src="https://img.shields.io/badge/baishyadimpal31%40gmail.com-082F33?style=flat-square&logo=gmail&logoColor=70DDC0" alt="baishyadimpal31@gmail.com" />
 </a>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Available%20for-Internships%20%26%20Collaborations-7C3AED?style=flat-square&labelColor=161B22" alt="Available for Internships and Collaborations" />
+<img src="https://img.shields.io/badge/Available%20for-Internships%20%26%20Collaborations-006D62?style=flat-square&labelColor=082F33" alt="Available for Internships and Collaborations" />
 
 </div>
-
-<br>
 
 ---
 
@@ -1220,7 +1036,7 @@ I welcome conversations about software engineering, machine learning, intelligen
 <br>
 
 <a href="https://github.com/CornHaki">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1500&color=A78BFA&center=true&vCenter=true&width=650&lines=Learn+with+curiosity.+Build+with+purpose.;Experiment.+Evaluate.+Improve.;Thank+you+for+visiting+my+GitHub+profile." alt="Thank you for visiting" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1500&color=168779&center=true&vCenter=true&width=650&lines=Learn+with+curiosity.+Build+with+purpose.;Experiment.+Evaluate.+Improve.;Thank+you+for+visiting+my+GitHub+profile." alt="Thank you for visiting" />
 </a>
 
 <br><br>
@@ -1229,6 +1045,6 @@ I welcome conversations about software engineering, machine learning, intelligen
 
 <sub>Guwahati, Assam, India</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:312E81,50:6D28D9,75:8B5CF6,100:4338CA&height=140&section=footer&animation=fadeIn" alt="Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:034449,65:00645F,100:BEF3DC&height=96&section=footer&animation=fadeIn" alt="Footer" />
 
 </div>
