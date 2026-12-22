@@ -900,27 +900,27 @@ Dimpal_Baishya:
 
 </div>
 
-<details>
-<summary><strong>Statistics, languages and contribution history</strong></summary>
+### Code worth exploring
 
-#### GitHub Analytics
+| Project | Where to look |
+| --- | --- |
+| **ECG research** | [Training and evaluation notebook](https://github.com/CornHaki/myocardial-infarction-detection/blob/main/myocardial_infarction_PTB_XL.ipynb) · Compare the four models on patient-separated data. |
+| **Raimona Cargo** | [Booking endpoint](https://github.com/CornHaki/transport-backend/blob/main/app.py#L334) · Follow a booking from the API request to [PDF invoice generation](https://github.com/CornHaki/transport-backend/blob/main/app.py#L83). |
+| **NeuroMemory** | [Text embeddings](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/core/retriever.py#L10) · Explore how messages become vectors, then inspect the [memory tests](https://github.com/CornHaki/NeuroHack/blob/main/memory_agent/tests/test_memory.py). |
+| **UseEquip** | [Firestore rules](https://github.com/CornHaki/useequip/blob/main/firestore.rules#L12-L29) · See how the app distinguishes account status, roles and ownership. |
+
+[Public repositories](https://github.com/CornHaki?tab=repositories) · [Commits by CornHaki](https://github.com/search?q=author%3ACornHaki&type=commits) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ACornHaki)
+
+<details>
+<summary><strong>Contribution streak, languages and activity</strong></summary>
 
 <div align="center">
 
 <a href="https://github.com/CornHaki">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=CornHaki&show_icons=true&include_all_commits=true&hide_border=false&border_radius=12&bg_color=071F23&title_color=70DDC0&icon_color=65CFB6&text_color=DCF5EB&border_color=034449&ring_color=6ADFC1&rank_icon=github&custom_title=GitHub%20Statistics" alt="Dimpal Baishya's GitHub Statistics" />
-</a>
-<a href="https://github.com/CornHaki">
   <img width="49%" src="https://streak-stats.demolab.com?user=CornHaki&theme=dark&background=071F23&border=034449&stroke=034449&ring=6ADFC1&fire=70DDC0&currStreakNum=BEF3DC&sideNums=BEF3DC&currStreakLabel=70DDC0&sideLabels=70DDC0&dates=98C5BD&border_radius=12" alt="GitHub Contribution Streak" />
 </a>
-
-<br><br>
-
 <a href="https://github.com/CornHaki?tab=repositories">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CornHaki&layout=compact&langs_count=8&hide_border=false&border_radius=12&bg_color=071F23&title_color=70DDC0&text_color=DCF5EB&border_color=034449&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
-</a>
-<a href="https://github.com/CornHaki">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CornHaki&theme=nord&utcOffset=5.5" alt="Commit Activity by Time of Day" />
 </a>
 
 <br><br>
@@ -929,24 +929,8 @@ Dimpal_Baishya:
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CornHaki&theme=nord" alt="GitHub Profile Summary" />
 </a>
 
-</div>
-
-#### GitHub Trophies
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=CornHaki&theme=algolia&no-frame=true&no-bg=true&column=6&row=2&margin-w=12&margin-h=12" alt="GitHub Profile Trophies" />
-</a>
-
-</div>
-
-#### Contribution Activity
-
-<div align="center">
-
 <a href="https://github.com/CornHaki">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CornHaki&bg_color=071F23&color=70DDC0&line=6ADFC1&point=BEF3DC&area=true&area_color=005352&hide_border=true&radius=12&custom_title=Dimpal%20Baishya%20%7C%20Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
+  <img width="460" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CornHaki&theme=nord&utcOffset=5.5" alt="Commit Activity by Time of Day" />
 </a>
 
 <br><br>
@@ -954,28 +938,6 @@ Dimpal_Baishya:
 <a href="https://github.com/CornHaki?tab=repositories">
   <img src="https://img.shields.io/github/last-commit/CornHaki/CornHaki?style=flat-square&logo=github&logoColor=white&label=Profile%20Updated&color=006D62&labelColor=082F33" alt="Profile Last Updated" />
 </a>
-<a href="https://github.com/CornHaki?tab=followers">
-  <img src="https://img.shields.io/github/followers/CornHaki?style=flat-square&logo=github&logoColor=white&label=Community&color=09685F&labelColor=082F33" alt="GitHub Community" />
-</a>
-<a href="https://github.com/CornHaki?tab=repositories">
-  <img src="https://img.shields.io/github/stars/CornHaki?affiliations=OWNER&style=flat-square&logo=github&logoColor=white&label=Repository%20Stars&color=08776B&labelColor=082F33" alt="Repository Stars" />
-</a>
-
-</div>
-
-#### Contribution Snake
-
-<div align="center">
-
-<a href="https://github.com/Platane/snk">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-    <img width="100%" alt="Contribution snake animation demonstration by Platane" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</a>
-
-<sub>Contribution grid animation demonstration by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 
 </div>
 
