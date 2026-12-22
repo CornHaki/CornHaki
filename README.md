@@ -886,6 +886,12 @@ Dimpal_Baishya:
 
 ## GitHub activity
 
+**80 commits across 5 featured repositories** · All contributors · Jan 1 – Dec 22, 2026
+
+<p align="center">
+  <img width="49%" src="./assets/monthly-commits.svg" alt="Monthly commits from January through December 22, 2026 — 20, 5, 16, 3, 1, 0, 0, 3, 13, 6, 0, 13" /> <img width="49%" src="./assets/repository-commits.svg" alt="Cargo frontend 25, ECG research 21, Cargo backend 17, NeuroHack 11, UseEquip 6" />
+</p>
+
 <p align="center"><a href="https://github.com/CornHaki?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://github.com/search?q=author%3ACornHaki&type=commits">Commit history</a> &nbsp; · &nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3ACornHaki">Pull requests</a></p>
 
 <p align="center">
